@@ -1,0 +1,128 @@
+<html>
+
+<head>
+   
+    <title>HeistInn</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #120f10;
+            color: #ffffff;
+        }
+
+        header {
+            background-color: #8f1d1d;
+            border-bottom: 3px solid #eab308;
+            padding: 14px 24px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            letter-spacing: 0.4px;
+            padding: 4px 2px;
+            border-bottom: 2px solid transparent;
+        }
+
+        nav a:hover {
+            color: #fde047;
+            border-bottom-color: #fde047;
+        }
+
+        .banner {
+            min-height: 440px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 48px 20px;
+            background:
+                radial-gradient(circle at top, rgba(185, 28, 28, 0.55), transparent 60%),
+                linear-gradient(135deg, #1a1112 0%, #2a0c0e 55%, #120f10 100%);
+        }
+
+        .banner-text {
+            width: 100%;
+            max-width: 640px;
+            text-align: center;
+            background-color: rgba(18, 15, 16, 0.85);
+            border: 1px solid rgba(253, 224, 71, 0.45);
+            border-radius: 14px;
+            padding: 28px 32px;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: #fde047;
+            margin-bottom: 8px;
+        }
+
+        .banner-text h1 {
+            margin: 0 0 10px;
+            font-size: 38px;
+            letter-spacing: 0.5px;
+        }
+
+        .banner-text p {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #f3f4f6;
+        }
+
+        .meta {
+            margin-top: 14px;
+            font-size: 13px;
+            color: #d1d5db;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav aria-label="Primary Navigation">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#dining">Private Dining</a>
+            <a href="#location">Location</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner" id="home">
+            <div class="banner-text">
+                <span class="tag">Money Heist-Themed Dining</span>
+                <h1>HeistInn</h1>
+                <p>North Indian curries, tandoori platters, Indo-Chinese favorites, mocktails, and private dining in
+                    Purnia.</p>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
